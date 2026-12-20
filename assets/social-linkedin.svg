@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="70" viewBox="0 0 270 70" fill="none">
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;}
+.mono{font-family:'Fira Code', 'SFMono-Regular', Consolas, monospace;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes ring{0%{r:5;opacity:.8}100%{r:14;opacity:0}}
+@keyframes shimmer{from{transform:translateX(-200px)}to{transform:translateX(900px)}}
+.fu{opacity:0;animation:fadeUp .7s ease forwards}
+
+</style>
+<defs>
+<linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0f2233"/></linearGradient>
+<linearGradient id="ssh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="sclip"><rect width="270" height="70" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#sclip)">
+<rect width="270" height="70" fill="url(#sbg)"/>
+<rect width="160" height="70" fill="url(#ssh)" style="animation:shimmer 6s linear infinite"/>
+<rect width="270" height="3" fill="#0a66c2"/>
+</g>
+<rect x=".5" y=".5" width="269" height="69" rx="15.5" stroke="#1e3a4c"/>
+<circle cx="38" cy="37" r="20" fill="#0a66c2" fill-opacity=".14"/>
+<g transform="translate(38 37)"><rect x="-11" y="-11" width="22" height="22" rx="4" fill="#0a66c2"/><path d="M-6 -2v8M-6 -6v.1M-1 6v-8M-1 1c0-2 1.5-3.2 3.3-3.2S6 -1 6 1v5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+<text x="70" y="33" font-size="15" font-weight="700" fill="#e6edf3">LinkedIn</text>
+<text x="70" y="51" font-size="12" class="mono" fill="#8ba3b8">mostafaemad</text>
+</svg>

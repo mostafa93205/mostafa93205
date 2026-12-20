@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="60" viewBox="0 0 840 60" fill="none">
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;}
+.mono{font-family:'Fira Code', 'SFMono-Regular', Consolas, monospace;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes ring{0%{r:5;opacity:.8}100%{r:14;opacity:0}}
+@keyframes shimmer{from{transform:translateX(-200px)}to{transform:translateX(900px)}}
+.fu{opacity:0;animation:fadeUp .7s ease forwards}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(220px)}}
+</style>
+<text x="0" y="30" font-size="24" font-weight="800" fill="#e6edf3">GitHub Activity</text>
+<text x="0" y="52" font-size="13" fill="#8ba3b8">Contributions, streaks and languages</text>
+<rect x="540" y="22" width="300" height="2" rx="1" fill="#1e3a4c"/>
+<rect x="540" y="22" width="80" height="2" rx="1" fill="#14b8a6" style="animation:slide 3s ease-in-out infinite alternate"/>
+</svg>
