@@ -22,9 +22,9 @@ NOW = [
 ]
 
 JOURNEY = [
-    ("Now", "Health Informatics Management", "Misr University for Science &amp; Technology"),
+    ("Senior", "Health Informatics Management", "MUST · 4th year · 2022 – 2026"),
     ("Work", "Quality &amp; Medical Files", "Healthy Co. for Quality &amp; Env. Services"),
-    ("B.Sc.", "Medical Equipment Technology", "October 6 University · CGPA 3.65"),
+    ("Training", "EHR Field Training", "57357 Hospital · Al Nas Hospital"),
 ]
 
 FOCUS = [
