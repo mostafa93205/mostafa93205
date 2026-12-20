@@ -55,10 +55,10 @@ ML_PROJECTS = [
      ["TF-IDF", "LogReg", "NLP"], "GREEN"),
     ("voice-gender", "Voice Gender Recognition", "Classifies speaker gender from acoustic features of a voice recording.",
      ["librosa", "LogReg", "K-Means"], "BLUE"),
-    ("house-rent", "House Rent Prediction", "Estimates monthly rent from property features with regression models.",
-     ["pandas", "scikit-learn", "Regression"], "NAVY"),
-    ("weather-forecast", "Weather Forecasting", "Forecasts weather conditions from historical measurements.",
-     ["Python", "Time series", "ML"], "GREEN2"),
+    ("house-rent", "House Rent Prediction", "Predicts monthly rent from size, rooms and city. Half within 21.5% of real rent.",
+     ["scikit-learn", "Random Forest", "Regression"], "NAVY"),
+    ("weather-forecast", "Weather Forecasting", "Forecasts Delhi daily temperature with Prophet, about 2°C typical error.",
+     ["Prophet", "Time series", "pandas"], "GREEN2"),
 ]
 
 SOCIALS = [

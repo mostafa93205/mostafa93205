@@ -39,8 +39,8 @@
   <a href="https://github.com/mostafa93205/voice-gender-recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-voice-gender.svg" /><img src="./assets/light/project-voice-gender.svg" width="49%" alt="Voice Gender Recognition" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mostafa93205"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-house-rent.svg" /><img src="./assets/light/project-house-rent.svg" width="49%" alt="House Rent Prediction" /></picture></a>
-  <a href="https://github.com/mostafa93205"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-weather-forecast.svg" /><img src="./assets/light/project-weather-forecast.svg" width="49%" alt="Weather Forecasting" /></picture></a>
+  <a href="https://github.com/mostafa93205/house-rent-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-house-rent.svg" /><img src="./assets/light/project-house-rent.svg" width="49%" alt="House Rent Prediction" /></picture></a>
+  <a href="https://github.com/mostafa93205/weather-forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-weather-forecast.svg" /><img src="./assets/light/project-weather-forecast.svg" width="49%" alt="Weather Forecasting" /></picture></a>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/h-stack.svg" /><img src="./assets/light/h-stack.svg" width="100%" alt="Tech Stack" /></picture></p>
