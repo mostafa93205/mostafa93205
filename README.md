@@ -35,8 +35,8 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/h-ml.svg" /><img src="./assets/light/h-ml.svg" width="100%" alt="Machine Learning" /></picture></p>
 
 <p align="center">
-  <a href="https://github.com/mostafa93205"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-icd10-classifier.svg" /><img src="./assets/light/project-icd10-classifier.svg" width="49%" alt="ICD-10 Code Classifier" /></picture></a>
-  <a href="https://github.com/mostafa93205"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-voice-gender.svg" /><img src="./assets/light/project-voice-gender.svg" width="49%" alt="Voice Gender Recognition" /></picture></a>
+  <a href="https://github.com/mostafa93205/icd10-classifier"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-icd10-classifier.svg" /><img src="./assets/light/project-icd10-classifier.svg" width="49%" alt="ICD-10 Code Classifier" /></picture></a>
+  <a href="https://github.com/mostafa93205/voice-gender-recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-voice-gender.svg" /><img src="./assets/light/project-voice-gender.svg" width="49%" alt="Voice Gender Recognition" /></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/mostafa93205"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-house-rent.svg" /><img src="./assets/light/project-house-rent.svg" width="49%" alt="House Rent Prediction" /></picture></a>
