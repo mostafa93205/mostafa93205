@@ -16,14 +16,14 @@ CHIPS = ["Health Informatics", "Machine Learning", "EHR", "Healthcare Quality"]
 
 NOW = [
     ("01", "Final year · Health Informatics Mgmt @ MUST"),
-    ("02", "Quality &amp; medical files @ Healthy Co."),
+    ("02", "Leading digital, quality &amp; licensing @ Healthy"),
     ("03", "Machine learning on healthcare data"),
     ("04", "Building an open EHR system"),
 ]
 
 JOURNEY = [
     ("Senior", "Health Informatics Management", "MUST · 4th year · 2022 – 2026"),
-    ("Work", "Quality &amp; Medical Files", "Healthy Co. for Quality &amp; Env. Services"),
+    ("Work", "Digital &amp; Quality Lead", "Healthy Co. · family business · web, social, licensing"),
     ("Training", "EHR Field Training", "57357 Hospital · Al Nas Hospital"),
 ]
 
