@@ -10,15 +10,15 @@ OUT.mkdir(exist_ok=True)
 
 # ============================== DATA ==============================
 NAME = "Mostafa Emad"
-ROLES = ["Health Informatics Management", "EHR &amp; Medical Records", "Medical Coding · ICD-10 · DRG",
-         "Healthcare Quality &amp; Accreditation", "Healthcare Data &amp; AI"]
-CHIPS = ["Health Informatics", "EHR", "Medical Coding", "Healthcare Quality"]
+ROLES = ["Health Informatics Management", "Machine Learning · Python", "EHR &amp; Medical Records",
+         "Medical Coding · ICD-10 · DRG", "Healthcare Quality &amp; Accreditation"]
+CHIPS = ["Health Informatics", "Machine Learning", "EHR", "Healthcare Quality"]
 
 NOW = [
-    ("01", "Health Informatics Management @ MUST"),
-    ("02", "Healthcare quality &amp; medical file management"),
-    ("03", "Building an open EHR system"),
-    ("04", "Heading toward radiology informatics"),
+    ("01", "Final year · Health Informatics Mgmt @ MUST"),
+    ("02", "Quality &amp; medical files @ Healthy Co."),
+    ("03", "Machine learning on healthcare data"),
+    ("04", "Building an open EHR system"),
 ]
 
 JOURNEY = [
@@ -31,26 +31,42 @@ FOCUS = [
     ("records", "EHR &amp; Records", "Workflows · data quality"),
     ("code", "Medical Coding", "ICD-10-CM · PCS · MS-DRG"),
     ("check", "Healthcare Quality", "Accreditation · audits · KPIs"),
-    ("chart", "Health Data", "Analytics · dashboards · AI"),
+    ("ml", "Machine Learning", "Prediction · NLP · forecasting"),
 ]
 
 # accents are theme token names, resolved per theme
 PROJECTS = [
+    ("care-connect", "Care Connect", "GIS platform for patient-centred care in Egypt, presented at a 2025 conference.",
+     ["Next.js", "GIS", "Digital Health"], "GREEN"),
     ("ehr", "EHR System", "Electronic Health Record app for managing patients, visits and medical history.",
-     ["TypeScript", "Web", "EHR"], "GREEN"),
+     ["TypeScript", "Web", "EHR"], "BLUE"),
+    ("hospital-ms", "Hospital Management System", "Resources, staff scheduling and patient records in one system. Team of 3.",
+     ["Python", "Django", "SQL"], "NAVY"),
     ("healthy-quality", "Healthy Quality", "Website for healthcare quality, accreditation and environmental services.",
-     ["HTML", "CSS", "Quality"], "BLUE"),
+     ["HTML", "CSS", "Quality"], "GREEN2"),
     ("moh-checker", "MOH Licensing Checker", "Automated monitoring of healthcare-facility licensing status.",
-     ["Python", "Django", "Automation"], "NAVY"),
+     ["Python", "Django", "Automation"], "BLUE"),
     ("rfid-wristband", "RFID Patient Wristband", "Real-time patient identification and tracking with RFID.",
-     ["ESP32", "FastAPI", "IoT"], "GREEN2"),
+     ["ESP32", "FastAPI", "IoT"], "GREEN"),
+]
+
+ML_PROJECTS = [
+    ("icd10-classifier", "ICD-10 Code Classifier", "Predicts the ICD-10-CM code from a diagnosis description with NLP.",
+     ["TF-IDF", "LogReg", "NLP"], "GREEN"),
+    ("voice-gender", "Voice Gender Recognition", "Classifies speaker gender from acoustic features of a voice recording.",
+     ["librosa", "LogReg", "K-Means"], "BLUE"),
+    ("house-rent", "House Rent Prediction", "Estimates monthly rent from property features with regression models.",
+     ["pandas", "scikit-learn", "Regression"], "NAVY"),
+    ("weather-forecast", "Weather Forecasting", "Forecasts weather conditions from historical measurements.",
+     ["Python", "Time series", "ML"], "GREEN2"),
 ]
 
 SOCIALS = [
+    ("web", "Website", "drhout.blog", "GREEN"),
     ("linkedin", "LinkedIn", "in/drhout", "#0a66c2"),
+    ("github", "GitHub", "mostafa93205", "TEXT"),
     ("email", "Email", "mommm93205@gmail.com", "GREEN"),
     ("uni", "University Email", "200041746@must.edu.eg", "NAVY"),
-    ("github", "GitHub", "mostafa93205", "TEXT"),
 ]
 
 # ============================== THEME =============================
@@ -127,6 +143,8 @@ ICONS = {
     "chart": '<path d="M-12 12h24" stroke="{c}" stroke-width="2" stroke-linecap="round"/><rect x="-10" y="0" width="5" height="9" rx="1" fill="{c}"/><rect x="-2" y="-7" width="5" height="16" rx="1" fill="{c}"/><rect x="6" y="-12" width="5" height="21" rx="1" fill="{c}"/>',
     "linkedin": '<rect x="-11" y="-11" width="22" height="22" rx="4" fill="{c}"/><path d="M-6 -2v8M-6 -6v.1M-1 6v-8M-1 1c0-2 1.5-3.2 3.3-3.2S6 -1 6 1v5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>',
     "email": '<rect x="-12" y="-9" width="24" height="18" rx="3" stroke="{c}" stroke-width="2"/><path d="m-11 -7 11 8 11-8" stroke="{c}" stroke-width="2" stroke-linejoin="round"/>',
+    "ml": '<path d="M-9 -8 0 0M-9 8 0 0M0 0 9 -8M0 0 9 8M-9 -8 -9 8M9 -8 9 8" stroke="{c}" stroke-width="1.6" stroke-opacity=".7"/><circle cx="-9" cy="-8" r="3.2" fill="{c}"/><circle cx="-9" cy="8" r="3.2" fill="{c}"/><circle r="3.6" fill="{c}"/><circle cx="9" cy="-8" r="3.2" fill="{c}"/><circle cx="9" cy="8" r="3.2" fill="{c}"/>',
+    "web": '<circle r="11" stroke="{c}" stroke-width="2"/><path d="M-11 0h22M0 -11c-5 5-5 17 0 22M0 -11c5 5 5 17 0 22" stroke="{c}" stroke-width="1.8"/>',
     "uni": '<path d="M0 -10 13 -4 0 2 -13 -4z" stroke="{c}" stroke-width="2" stroke-linejoin="round"/><path d="M-8 -1v6c0 2 4 4 8 4s8-2 8-4v-6M13 -4v8" stroke="{c}" stroke-width="2" stroke-linecap="round"/>',
     "github": '<path d="M0-12a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 0-12z" fill="{c}"/>',
 }
@@ -289,7 +307,7 @@ def footer():
 <g clip-path="url(#ftclip)"><polyline points="{ecg}" stroke="{GREEN}" stroke-opacity=".5" stroke-width="2" fill="none"
  stroke-dasharray="2600" stroke-dashoffset="2600" style="animation:draw 5s linear infinite"/></g>
 <text x="{w/2}" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="{TEXT}">Better data <tspan fill="{GREEN}">→</tspan> better care</text>
-<text x="{w/2}" y="84" text-anchor="middle" font-size="13" fill="{MUTED}">Thanks for visiting — let's build the future of healthcare together.</text>"""
+<text x="{w/2}" y="84" text-anchor="middle" font-size="13" fill="{MUTED}">drhout.blog  ·  Thanks for visiting — let's build the future of healthcare together.</text>"""
     return svg(w, h, body)
 
 
@@ -302,12 +320,13 @@ def build():
         "focus.svg": focus_card(),
         "h-focus.svg": section("Health Informatics Focus", "Where healthcare meets data"),
         "h-projects.svg": section("Featured Projects", "Things I've built at the intersection of care and code"),
+        "h-ml.svg": section("Machine Learning", "Python · pandas · scikit-learn · NLP · forecasting"),
         "h-stack.svg": section("Tech Stack", "Tools I use every day"),
         "h-stats.svg": section("GitHub Activity", "Contributions, streaks and languages"),
         "h-connect.svg": section("Let's Connect", "Open to health-informatics roles and collaborations"),
         "footer.svg": footer(),
     }
-    for p in PROJECTS:
+    for p in PROJECTS + ML_PROJECTS:
         files[f"project-{p[0]}.svg"] = project_card(*p)
     for s in SOCIALS:
         files[f"social-{s[0]}.svg"] = social_card(*s)

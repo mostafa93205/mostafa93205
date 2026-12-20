@@ -18,12 +18,12 @@ text{font-family:Inter, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;
 <g clip-path="url(#pclip)">
 <rect width="410" height="170" fill="url(#pbg)"/>
 <rect width="160" height="170" fill="url(#psh)" style="animation:shimmer 6s linear infinite"/>
-<rect width="410" height="3" fill="#1d4ed8"/>
+<rect width="410" height="3" fill="#0b7a3e"/>
 </g>
 <rect x=".5" y=".5" width="409" height="169" rx="15.5" stroke="#dfe5ee"/>
-<circle cx="34" cy="42" r="8" fill="#1d4ed8" fill-opacity=".2"/><circle cx="34" cy="42" r="4" fill="#1d4ed8"/>
+<circle cx="34" cy="42" r="8" fill="#0b7a3e" fill-opacity=".2"/><circle cx="34" cy="42" r="4" fill="#0b7a3e"/>
 <text x="52" y="48" font-size="18" font-weight="800" fill="#071D59">Healthy Quality</text>
-<text x="384" y="47" text-anchor="end" font-size="18" fill="#1d4ed8" style="animation:nudge 1.8s ease-in-out infinite">→</text>
+<text x="384" y="47" text-anchor="end" font-size="18" fill="#0b7a3e" style="animation:nudge 1.8s ease-in-out infinite">→</text>
 <text x="26" y="82" font-size="13" fill="#5a6a8a">Website for healthcare quality, accreditation and</text><text x="26" y="101" font-size="13" fill="#5a6a8a">environmental services.</text>
-<rect x="26" y="124" width="48" height="24" rx="12" fill="#1d4ed8" fill-opacity=".12"/><text x="50.0" y="140" text-anchor="middle" class="mono" font-size="11" fill="#1d4ed8">HTML</text><rect x="82" y="124" width="41" height="24" rx="12" fill="#1d4ed8" fill-opacity=".12"/><text x="102.5" y="140" text-anchor="middle" class="mono" font-size="11" fill="#1d4ed8">CSS</text><rect x="131" y="124" width="69" height="24" rx="12" fill="#1d4ed8" fill-opacity=".12"/><text x="165.5" y="140" text-anchor="middle" class="mono" font-size="11" fill="#1d4ed8">Quality</text>
+<rect x="26" y="124" width="48" height="24" rx="12" fill="#0b7a3e" fill-opacity=".12"/><text x="50.0" y="140" text-anchor="middle" class="mono" font-size="11" fill="#0b7a3e">HTML</text><rect x="82" y="124" width="41" height="24" rx="12" fill="#0b7a3e" fill-opacity=".12"/><text x="102.5" y="140" text-anchor="middle" class="mono" font-size="11" fill="#0b7a3e">CSS</text><rect x="131" y="124" width="69" height="24" rx="12" fill="#0b7a3e" fill-opacity=".12"/><text x="165.5" y="140" text-anchor="middle" class="mono" font-size="11" fill="#0b7a3e">Quality</text>
 </svg>
