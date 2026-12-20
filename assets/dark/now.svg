@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="230" viewBox="0 0 410 230" fill="none">
+<style>
+text{font-family:Inter, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;}
+.mono{font-family:'Fira Code', 'SFMono-Regular', Consolas, monospace;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes ring{0%{r:5;opacity:.8}100%{r:14;opacity:0}}
+@keyframes shimmer{from{transform:translateX(-200px)}to{transform:translateX(900px)}}
+.fu{opacity:0;animation:fadeUp .7s ease forwards}
+
+</style>
+<defs>
+<linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05133b"/><stop offset="1" stop-color="#071D59"/></linearGradient>
+<linearGradient id="nsh" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<clipPath id="nclip"><rect width="410" height="230" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#nclip)">
+<rect width="410" height="230" fill="url(#nbg)"/>
+<rect width="160" height="230" fill="url(#nsh)" style="animation:shimmer 6s linear infinite"/>
+<rect width="410" height="3" fill="#6b9bff"/>
+</g>
+<rect x=".5" y=".5" width="409" height="229" rx="15.5" stroke="#1c3576"/>
+<text x="26" y="42" font-size="12" font-weight="700" letter-spacing="2" fill="#6b9bff">CURRENTLY</text>
+<circle cx="378" cy="38" r="4" fill="#16b35c" style="animation:pulse 1.4s infinite"/>
+<g class="fu" style="animation-delay:0.20s"><rect x="26" y="66" width="22" height="22" rx="6" fill="#16b35c" fill-opacity=".15"/><text x="37" y="82" text-anchor="middle" font-size="12" font-weight="800" fill="#16b35c">01</text><text x="60" y="82" font-size="14" fill="#f2f5fc">Health Informatics Management @ MUST</text></g><g class="fu" style="animation-delay:0.35s"><rect x="26" y="102" width="22" height="22" rx="6" fill="#6b9bff" fill-opacity=".15"/><text x="37" y="118" text-anchor="middle" font-size="12" font-weight="800" fill="#6b9bff">02</text><text x="60" y="118" font-size="14" fill="#f2f5fc">Healthcare quality &amp; medical file management</text></g><g class="fu" style="animation-delay:0.50s"><rect x="26" y="138" width="22" height="22" rx="6" fill="#9db6ff" fill-opacity=".15"/><text x="37" y="154" text-anchor="middle" font-size="12" font-weight="800" fill="#9db6ff">03</text><text x="60" y="154" font-size="14" fill="#f2f5fc">Building an open EHR system</text></g><g class="fu" style="animation-delay:0.65s"><rect x="26" y="174" width="22" height="22" rx="6" fill="#4fd08a" fill-opacity=".15"/><text x="37" y="190" text-anchor="middle" font-size="12" font-weight="800" fill="#4fd08a">04</text><text x="60" y="190" font-size="14" fill="#f2f5fc">Heading toward radiology informatics</text></g>
+</svg>

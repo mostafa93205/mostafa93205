@@ -15,10 +15,16 @@ USER = sys.argv[1] if len(sys.argv) > 1 else "mostafa93205"
 OUT = Path(sys.argv[2] if len(sys.argv) > 2 else "dist")
 OUT.mkdir(parents=True, exist_ok=True)
 
-BG1, BG2, BORDER = "#0b1220", "#0f2233", "#1e3a4c"
-TEXT, MUTED = "#e6edf3", "#8ba3b8"
-TEAL, SKY, INDIGO, AMBER = "#14b8a6", "#0ea5e9", "#6366f1", "#f59e0b"
-FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
+# MUST identity: navy #071D59 + university green #079E4A (same values as generate.py)
+THEMES = {
+    "light": dict(BG1="#ffffff", BG2="#f4f6fa", BORDER="#dfe5ee", TEXT="#071D59", MUTED="#5a6a8a",
+                  TEAL="#079E4A", SKY="#1d4ed8", INDIGO="#071D59", AMBER="#0b7a3e",
+                  LANG=["#071D59", "#079E4A", "#1d4ed8", "#5cc98b", "#7f9cf5", "#aab6cc"]),
+    "dark": dict(BG1="#05133b", BG2="#071D59", BORDER="#1c3576", TEXT="#f2f5fc", MUTED="#a3b2d4",
+                 TEAL="#16b35c", SKY="#6b9bff", INDIGO="#9db6ff", AMBER="#4fd08a",
+                 LANG=["#16b35c", "#6b9bff", "#4fd08a", "#9db6ff", "#2f6fdc", "#5b6b8c"]),
+}
+FONT = "Inter, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 
 QUERY = """
 query($login: String!) {
@@ -131,9 +137,10 @@ def languages_card(u):
     for r in u["repositories"]["nodes"]:
         for e in r["languages"]["edges"]:
             n = e["node"]["name"]
-            size, color = totals.get(n, (0, None))
-            totals[n] = (size + e["size"], e["node"]["color"] or MUTED)
-    top = sorted(totals.items(), key=lambda kv: -kv[1][0])[:6]
+            size = totals.get(n, 0)
+            totals[n] = size + e["size"]
+    ranked = sorted(totals.items(), key=lambda kv: -kv[1])[:6]
+    top = [(n, (sz, LANG[i])) for i, (n, sz) in enumerate(ranked)]
     whole = sum(v[0] for _, v in top) or 1
     w, h = 410, 230
     body = f'<text x="26" y="40" font-size="12" font-weight="700" letter-spacing="2" fill="{SKY}">TOP LANGUAGES</text>'
@@ -157,6 +164,8 @@ def languages_card(u):
 
 
 user = gql()
-(OUT / "stats.svg").write_text(stats_card(user), encoding="utf-8")
-(OUT / "languages.svg").write_text(languages_card(user), encoding="utf-8")
-print("stats.svg and languages.svg written to", OUT)
+for theme, colours in THEMES.items():
+    globals().update(colours)
+    (OUT / f"stats-{theme}.svg").write_text(stats_card(user), encoding="utf-8")
+    (OUT / f"languages-{theme}.svg").write_text(languages_card(user), encoding="utf-8")
+print("stats and languages cards (light + dark) written to", OUT)
